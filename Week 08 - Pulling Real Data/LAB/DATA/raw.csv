@@ -10,6 +10,7 @@ id,name,full_name,private,description,fork,license_name
 7567351,raspberryio,python/raspberryio,False,Source code for raspberry.io,False,Other
 8930173,pycon-code-of-conduct,python/pycon-code-of-conduct,False,pycon code of conduct,False,
 13414105,peps,python/peps,False,Python Enhancement Proposals,False,
+15926039,packaging.python.org,python/packaging.python.org,False,Python Packaging User Guide,False,
 23242304,psf-salt,python/psf-salt,False,PSF infrastructure configuration,False,MIT License
 23553472,docsbuild-scripts,python/docsbuild-scripts,False,Scripts for building the documentation on docs.python.org,False,
 24216135,planet,python/planet,False,Configuration for Python planets,False,
@@ -56,7 +57,7 @@ id,name,full_name,private,description,fork,license_name
 154145163,python-docs-zh-cn,python/python-docs-zh-cn,False,Simplified Chinese translation of the Python documentation,False,
 165752308,mypy_extensions,python/mypy_extensions,False,Extensions for mypy,False,Other
 170376737,steering-council,python/steering-council,False,Communications from the Steering Council,False,
-172050043,codespeed,python/codespeed,False,A fork of Codespeed that includes the instances run at https://speed.python.org/ and https://speed.pypy.org,True,Other
+172050043,codespeed,python/codespeed,False,A fork of Codespeed that includes the instances run at https://speed.python.org/ and https://speed.pypy.org,False,Other
 182553592,python-docs-it,python/python-docs-it,False,Italian translation of the Python documentation.,False,
 185224402,python-docs-es,python/python-docs-es,False,Spanish translation of the Python documentation.,False,Other
 189480743,cherry-picker,python/cherry-picker,False,🐍🍒⛏ Utility script for backporting/cherry-picking CPython changes from master into one of the maintenance branches.,False,Apache License 2.0
