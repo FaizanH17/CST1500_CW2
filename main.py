@@ -72,7 +72,8 @@ conn.close()
 pages = [
     st.Page("pages/1_data.py", title="Data"),
     st.Page("pages/2_dashboard.py", title="Dashboard"),
-    st.Page("pages/3_manage.py", title="Manage")
+    st.Page("pages/3_manage.py", title="Manage"),
+    st.Page("pages/4_Ask_AI.py", title="Ask AI")
 ]
 
 navigation = st.navigation(pages, position="sidebar")
